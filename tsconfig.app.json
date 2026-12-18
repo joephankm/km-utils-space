@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+
+    /* App Settings */
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+
+    /* File Layout */
+    "rootDir": "./src",
+    "outDir": "./dist"
+  },
+
+  /* --- TSC Alias: replace alias paths with relative paths after compilation --- */
+  "tsc-alias": {
+    "resolveFullPaths": true /* also add missing extensions (`./foo` → `./foo.js`) so the output runs in plain Node */
+  },
+  "include": ["src"]
+}
