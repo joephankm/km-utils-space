@@ -23,5 +23,19 @@
             }
         }
     },
+    "km-node-env": {
+        "name": "km-node-env",
+        "scope": "",
+        "version": "",
+        "defaultScope": "km8.envs",
+        "mainFile": "index.ts",
+        "rootDir": "src/shared/envs/km-node-env",
+        "config": {
+            "bitdev.general/envs/bit-env@6.0.9": {},
+            "teambit.envs/envs": {
+                "env": "bitdev.general/envs/bit-env"
+            }
+        }
+    },
     "$schema-version": "17.0.0"
 }
