@@ -2,14 +2,18 @@
   "author": "Joe Phan",
   "scripts": {
     "hello": "tsx scripts/hello.ts",
+    "hello-bit": "tsx scripts/hello-bit.ts",
     "format": "prettier --write .",
     "lint": "tsc -b --noEmit && eslint",
-    "prepare": "node .husky/install.mjs"
+    "prepare": "node .husky/install.mjs",
+    "postinstall": "bit link && bit compile",
+    "test": "vitest run"
   },
   "dependencies": {
     "tsx": "^4.23.16"
   },
   "devDependencies": {
+    "@bitdev/node.node-env": "6.0.29",
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
@@ -19,7 +23,8 @@
     "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^4.1.12"
   },
   "type": "module",
   "engines": {

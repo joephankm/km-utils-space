@@ -1,2 +1,5 @@
 allowBuilds:
   esbuild: true
+  # Pulled in by @bitdev/node.node-env; prebuilt binaries / donation message only, no build needed
+  '@parcel/watcher': false
+  core-js: false
