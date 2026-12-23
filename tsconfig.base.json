@@ -2,7 +2,8 @@
   "compilerOptions": {
     /* Absolute Import */
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@km8/utils.*": ["./src/shared/utils/*/index.ts"]
     },
 
     /* Type Checking */
