@@ -1,2 +1,6 @@
+# Only warn when node_modules is out of sync before `pnpm <script>`, never auto-install
+verifyDepsBeforeRun: warn
+
+# Packages allowed to run their own install scripts (postinstall, etc.)
 allowBuilds:
   esbuild: true
