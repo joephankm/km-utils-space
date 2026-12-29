@@ -28,7 +28,8 @@ export default defineConfig(
     },
   },
   {
-    files: ['src/**/*.ts'],
+    files: ['**/*.ts'],
+    ignores: ['core/commands/**'],
     languageOptions: {
       globals: globals.node,
       parserOptions: {
@@ -38,11 +39,11 @@ export default defineConfig(
     },
   },
   {
-    files: ['scripts/**/*.ts'],
+    files: ['core/commands/**/*.ts'],
     languageOptions: {
       globals: globals.node,
       parserOptions: {
-        project: './tsconfig.script.json',
+        project: './tsconfig.command.json',
         tsconfigRootDir: import.meta.dirname,
       },
     },

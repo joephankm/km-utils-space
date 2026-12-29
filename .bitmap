@@ -9,13 +9,13 @@
  */
 
 {
-    "hello-bit": {
-        "name": "hello-bit",
+    "sandbox/hello-bit": {
+        "name": "sandbox/hello-bit",
         "scope": "",
         "version": "",
         "defaultScope": "km8.utils",
         "mainFile": "index.ts",
-        "rootDir": "src/shared/utils/hello-bit",
+        "rootDir": "sandbox/hello-bit",
         "config": {
             "bitdev.node/node-env@6.0.29": {},
             "teambit.envs/envs": {

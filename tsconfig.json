@@ -3,6 +3,6 @@
   "files": [],
   "references": [
     { "path": "./tsconfig.app.json" },
-    { "path": "./tsconfig.script.json" }
+    { "path": "./tsconfig.command.json" }
   ]
 }

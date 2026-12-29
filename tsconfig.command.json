@@ -2,9 +2,9 @@
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
     "composite": true,
-    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.script.tsbuildinfo",
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.command.tsbuildinfo",
 
-    /* Script settings */
+    /* Command settings */
     "target": "ES2023",
     "lib": ["ES2023"],
     "module": "preserve",
@@ -12,5 +12,5 @@
     "types": ["node"],
     "noEmit": true
   },
-  "include": ["scripts", "src"]
+  "include": ["core"]
 }

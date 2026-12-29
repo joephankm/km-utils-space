@@ -1,11 +1,10 @@
 {
   "author": "Joe Phan",
   "scripts": {
-    "hello": "tsx scripts/hello.ts",
-    "hello-bit": "tsx scripts/hello-bit.ts",
     "build": "tsc -p tsconfig.app.json && tsc-alias -p tsconfig.app.json",
-    "bit:prepare": "tsx scripts/tools/bit-process.ts prepare",
-    "bit:finish": "tsx scripts/tools/bit-process.ts finish",
+    "bit:prepare": "tsx core/commands/dev/bit-process.ts prepare",
+    "bit:finish": "tsx core/commands/dev/bit-process.ts finish",
+    "bit:map-tsconfig": "tsx core/commands/dev/bit-tsconfig.ts map",
     "format": "prettier --write .",
     "lint": "tsc -b --noEmit && eslint",
     "prepare": "node .husky/install.mjs",

@@ -1,0 +1,10 @@
+export { runBitCommand } from './main/bitCommand.js';
+export { readBitmap } from './helpers/bitmap.js';
+export { REACH_TIMEOUT_MS, REGISTRY_URL, ROOT_PATH } from './constants.js';
+export { BitProcessError, fail, tryCatch } from './functions/errorHandler.js';
+export { matchComponentId } from './helpers/componentId.js';
+export { execCommand } from './helpers/executor.js';
+export { generatePackageName, scopeIdToPrefix } from './helpers/packageName.js';
+export { readTsconfigFile, replaceTsconfigContent } from './helpers/tsconfig.js';
+export type { BitmapComponent, TsCompilerOptions, TsConfig, TsConfigPaths, TsconfigReplacements } from './types.js';
+export { default as validator } from './validator.js';
