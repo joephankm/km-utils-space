@@ -11,7 +11,7 @@
     "types": ["node"],
 
     /* File Layout */
-    "rootDir": "./src",
+    "rootDir": ".",
     "outDir": "./dist"
   },
 
@@ -19,5 +19,6 @@
   "tsc-alias": {
     "resolveFullPaths": true /* also add missing extensions (`./foo` → `./foo.js`) so the output runs in plain Node */
   },
-  "include": ["src"]
+  "include": ["**/*"],
+  "exclude": ["core/commands", "dist"]
 }

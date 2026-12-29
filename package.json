@@ -1,10 +1,13 @@
 {
   "author": "Joe Phan",
   "scripts": {
-    "play": "tsx scripts/dev/sandbox.ts",
     "build": "tsc -p tsconfig.app.json && tsc-alias -p tsconfig.app.json",
-    "bit:prepare": "tsx scripts/tool/bitStage.ts prepare",
-    "bit:finish": "tsx scripts/tool/bitStage.ts finish",
+    "bit:prepare": "tsx core/commands/tool/bitStage.ts prepare",
+    "bit:finish": "tsx core/commands/tool/bitStage.ts finish",
+    "bit:map-tsconfig": "tsx core/commands/tool/bitTsconfig.ts map",
+    "dev:sandbox": "tsx core/commands/dev/sandbox.ts",
+    "dev:smoke": "tsx core/commands/dev/smoke.ts",
+    "play": "tsx core/commands/dev/sandbox.ts",
     "format": "prettier --write .",
     "lint": "tsc -b --noEmit && eslint",
     "prepare": "node .husky/install.mjs",
