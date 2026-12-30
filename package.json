@@ -1,4 +1,7 @@
 {
+  "name": "km-utils-space",
+  "version": "1.0.0",
+  "description": "KM Utils workspace",
   "author": "Joe Phan",
   "scripts": {
     "build": "tsc -p tsconfig.app.json && tsc-alias -p tsconfig.app.json",
